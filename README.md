@@ -263,7 +263,7 @@ python visualizations/covid_dashboard.py
 
 ## 👩‍💻 Author
 
-**Shriyanka Bhardwaj**
+**Shriyanka Kumari**
 
 Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
