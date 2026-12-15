@@ -1,11 +1,16 @@
 
+# Python
 __pycache__/
 *.pyc
 .venv/
 venv/
 .env
 
-# Temporary files
-*.log
+# Large COVID-19 datasets
+data/raw/covid_global_data.csv
+data/processed/covid_cleaned_data.csv
+data/processed/covid_numpy_analysis.csv
+
+# OS files
 .DS_Store
 Thumbs.db
